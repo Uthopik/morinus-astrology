@@ -37,7 +37,7 @@ chmod +x ./Morinus-Py3-x86_64.AppImage
 - **Maitreya v8.2** **[Here](https://github.com/Uthopik/maitreya-astrology)**
 - **Oroboros v20260924** **[Here](https://github.com/Uthopik/oroboros-astrology)**
 - **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
-- Numerology in **Base 9**, **Base 22** and **Divine Triange** **[Here](https://github.com/Uthopik/numerology)**
+- Numerology in **Base 9**, **Base 22** and **Divine Triangle** **[Here](https://github.com/Uthopik/numerology)**
 
 <p align="center">
   <img src="Images/morinus2.png" alt="Captura centrada" width="800">
